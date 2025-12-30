@@ -1,0 +1,45 @@
+<svg width="1894" height="781" viewBox="0 0 1894 781" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main gradient -->
+    <linearGradient id="bgPremium2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"></stop>
+      <stop offset="100%" stop-color="#f0f9ff"></stop>
+    </linearGradient>
+
+    <!-- Data glow -->
+    <radialGradient id="accentGlow2" cx="65%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="rgba(0,140,255,0.3)"></stop>
+      <stop offset="100%" stop-color="rgba(0,140,255,0)"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1894" height="781" fill="url(#bgPremium2)"></rect>
+  <rect width="1894" height="781" fill="url(#accentGlow2)"></rect>
+
+  <!-- Dynamic data waves -->
+  <path d="M0 520 Q360 430 720 500 T1440 460 T1894 420" fill="none" stroke="rgba(0,140,255,0.5)" stroke-width="6"></path>
+
+  <path d="M0 560 Q360 500 720 540 T1440 520 T1894 480" fill="none" stroke="rgba(0,200,180,0.35)" stroke-width="4"></path>
+
+  <!-- Floating AI cards -->
+  <g fill="rgba(255,255,255,0.7)" stroke="rgba(0,0,0,0.05)">
+    <rect x="1380" y="420" width="160" height="160" rx="22"></rect>
+    <rect x="1560" y="360" width="120" height="120" rx="20"></rect>
+    <rect x="1700" y="440" width="90" height="90" rx="18"></rect>
+  </g>
+
+  <!-- Network nodes -->
+  <g stroke="rgba(0,140,255,0.6)" stroke-width="2">
+    <line x1="320" y1="320" x2="460" y2="260"></line>
+    <line x1="460" y1="260" x2="620" y2="330"></line>
+    <line x1="620" y1="330" x2="800" y2="280"></line>
+  </g>
+
+  <g fill="rgba(0,140,255,0.9)">
+    <circle cx="320" cy="320" r="6"></circle>
+    <circle cx="460" cy="260" r="6"></circle>
+    <circle cx="620" cy="330" r="6"></circle>
+    <circle cx="800" cy="280" r="6"></circle>
+  </g>
+</svg>
